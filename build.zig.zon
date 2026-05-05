@@ -1,0 +1,13 @@
+.{
+    .name = .cimport_test,
+    .version = "0.0.0",
+    .fingerprint = 0x7acd59f78a94da3a, // Changing this has security and trust implications.
+    .minimum_zig_version = "0.16.0",
+    .dependencies = .{},
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "main.zig",
+        "c.h",
+    },
+}
